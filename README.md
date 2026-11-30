@@ -18,6 +18,17 @@ flowchart TD
 - The firmware filters electrical measurements and keeps charging states and cutoff logic separate.
 - A local LCD and Blynk report the controller state.
 
+## Components
+
+| Component | Use | Verified model or detail |
+| --- | --- | --- |
+| ESP32 Dev Module | Runs the monitoring and charging-state logic | PlatformIO esp32dev target |
+| Solar and battery measurement channels | Provide conditioned voltage and current readings | Three analog input channels |
+| DHT11 | Measures local temperature and humidity | Single-wire digital interface |
+| I2C character LCD | Displays controller and charge status | 20 by 4, address 0x27 |
+| Relay command channel | Represents the firmware charge request | GPIO27 logic output |
+| Blynk dashboard | Reports measurements and estimated battery state | Optional network telemetry |
+
 ## Pin assignments
 
 | Board | Signal | Pin | Notes |
@@ -39,3 +50,12 @@ flowchart TD
 ## Configuration notes
 
 - Pin source: src/main.cpp, SHA-256 prefix cc0aedb17768. The reference describes controller-level signals.
+
+## Release notes
+
+- The ESP32 code publishes its charge decision as a logic trace. Wi-Fi and Blynk default to offline. Set the local Wi-Fi and Blynk placeholders for a test account before enabling PORTFOLIO_ENABLE_NETWORK.
+
+## Source files
+
+- [source/firmware/platformio.ini](source/firmware/platformio.ini)
+- [source/firmware/src/main.cpp](source/firmware/src/main.cpp)
