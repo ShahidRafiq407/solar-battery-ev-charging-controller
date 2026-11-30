@@ -17,3 +17,25 @@ flowchart TD
 
 - The firmware filters electrical measurements and keeps charging states and cutoff logic separate.
 - A local LCD and Blynk report the controller state.
+
+## Pin assignments
+
+| Board | Signal | Pin | Notes |
+| --- | --- | --- | --- |
+| ESP32 Dev Module | Conditioned solar-voltage input | GPIO34 | Expected at the controller ADC. |
+| ESP32 Dev Module | Conditioned battery-voltage input | GPIO32 | Expected at the controller ADC. |
+| ESP32 Dev Module | Conditioned current input | GPIO35 | Expected at the controller ADC. |
+| ESP32 Dev Module | DHT11 data | GPIO4 | Environmental sensor data. |
+| ESP32 Dev Module | Relay command | GPIO27 | Controller logic output. |
+| ESP32 Dev Module | I2C LCD SDA | GPIO21 | Explicit Wire initialization. |
+| ESP32 Dev Module | I2C LCD SCL | GPIO22 | Explicit Wire initialization. |
+
+## Setup and verification
+
+1. Trace the solar and battery measurements through the firmware filters and charge state.
+2. Use simulated or isolated low-voltage inputs with the power stage disconnected, and observe the displayed state and logic command.
+3. Review Blynk telemetry using a separate test configuration owned by the operator.
+
+## Configuration notes
+
+- Pin source: src/main.cpp, SHA-256 prefix cc0aedb17768. The reference describes controller-level signals.
