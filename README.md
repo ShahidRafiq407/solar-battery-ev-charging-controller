@@ -2,6 +2,8 @@
 
 ESP32 charging-station firmware that uses solar and battery readings to make relay decisions and reports status to Blynk.
 
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Solar and Battery EV Charging Controller guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/solar-and-battery-ev-charging-controller/).
+
 **Stage** · Firmware prototype
 
 ## System overview
@@ -59,3 +61,7 @@ flowchart TD
 
 - [source/firmware/platformio.ini](source/firmware/platformio.ini)
 - [source/firmware/src/main.cpp](source/firmware/src/main.cpp)
+
+## Built by SMB Robotics
+
+This project was built and tested by [SMB Robotics](https://smbrobotic.com/), an engineering team in Pakistan. Browse more open builds in our [ESP32 project ideas we have actually built](https://smbrobotic.com/esp32-project-ideas/). Need a custom version? See our [custom robotics services](https://smbrobotic.com/custom-robotics-services/) and [custom PCB design services](https://smbrobotic.com/custom-pcb-design-services/).
