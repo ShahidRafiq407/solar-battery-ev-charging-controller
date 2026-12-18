@@ -2,7 +2,7 @@
 
 ESP32 charging-station firmware that uses solar and battery readings to make relay decisions and reports status to Blynk.
 
-**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Solar and Battery EV Charging Controller guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/solar-and-battery-ev-charging-controller/).
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Solar and Battery EV Charging Controller guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/solar-charging-station/).
 
 **Stage** · Firmware prototype
 
